@@ -1,0 +1,9 @@
+install bootstrap package via npm
+```
+npm install --save bootstrap@4.0.0-alpha.6
+```
+
+add this below line in src/style.css
+```
+@import "~bootstrap/dist/css/bootstrap.min.css";
+```
